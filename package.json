@@ -1,0 +1,32 @@
+{
+  "name": "@onda/design-system",
+  "version": "0.1.0",
+  "description": "Design system da ONDA: tokens, CSS, componentes React e assets de marca.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "./src/react/index.js",
+  "exports": {
+    ".": "./src/react/index.js",
+    "./styles.css": "./src/css/styles.css",
+    "./tokens.css": "./src/css/tokens.css",
+    "./components.css": "./src/css/components.css",
+    "./fonts.css": "./src/css/fonts.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./assets/*": "./assets/*"
+  },
+  "files": ["src", "tokens", "assets", "docs"],
+  "sideEffects": ["**/*.css"],
+  "scripts": {
+    "build:tokens": "node scripts/build-tokens.mjs",
+    "check": "node scripts/build-tokens.mjs && node scripts/check.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

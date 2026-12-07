@@ -1,0 +1,4 @@
+/* Entrada única: fontes + tokens + componentes. */
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./components.css";
