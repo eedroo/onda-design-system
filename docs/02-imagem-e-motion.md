@@ -4,9 +4,11 @@
 
 | Acabamento | Descrição | Quando |
 | --- | --- | --- |
-| Clay | Objetos foscos areia/branco, luz de estúdio suave, fundo `profundo` | Conceitos: método, sistema, ideia |
-| Vidro | Translúcido, refração no espectro Iridescente | Tecnologia, IA, Onda OS |
-| Blueprint | Malha wireframe hairline | Estratégia, planeamento |
+| Clay | Objetos foscos areia/branco, luz de estúdio suave, fundo `profundo` (`clay-icosaedro`, `clay-cacho`, `clay-torcido`, `clay-onda`) | Conceitos: método, sistema, ideia |
+| Vidro holográfico | Metal iridescente que reflete azul, violeta, magenta e ciano (`vidro-blob`, `vidro-cacho`, `vidro-torcido`) | Tecnologia, IA, Onda OS |
+| Blueprint | Malha wireframe hairline, em tinta ou areia (`wire-coracao`, `wire-esfera`, `wire-onda`) | Estratégia, planeamento; coração = comunidade e clientes |
+
+Ficheiros em assets/materia (PNG transparente). Composição-assinatura: vidro sobre Luz com um wireframe areia atrás. Clay e vidro nunca na mesma peça.
 
 Formas: torus torcido, onda sólida, esfera, coração (reservado a comunidade e clientes), barra de luz. Nunca personagens nem 3D cartoon.
 

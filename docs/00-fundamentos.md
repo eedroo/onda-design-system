@@ -9,7 +9,7 @@ A ONDA junta duas forças, e cada peça deve mostrar as duas.
 | Camada | Representa | Elementos | Tokens e classes |
 | --- | --- | --- | --- |
 | Estrutura | Método, dados, tecnologia, Onda OS | Grelha, hairlines, Blueprint (wireframe), Etiqueta mono, Seta ↘ | `grid`, `border`, `t-meta`, `.o-grelha` |
-| Onda | Criatividade, emoção, resultado | Luz (gradiente com grão), Frequência, 3D vidro, fotografia com movimento | `.o-luz--mare`, `--iridescente`, `--brasa`, `--abismo` |
+| Onda | Criatividade, emoção, resultado | Luz (gradiente com grão), Frequência, Matéria 3D (clay e vidro holográfico), fotografia com movimento | `.o-luz--mare`, `--iridescente`, `--brasa`, `--abismo`; assets/materia |
 | Farol | A marca como guia | Estrela de 4 pontas redesenhada | assets/Farol |
 
 **Frase-tese:** Estratégia é estrutura. Criatividade é onda.
