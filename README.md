@@ -48,8 +48,10 @@ export function Hero() {
 | `assets/logo/` | Lockups em contornos: principal, wordmark, TEAM, SPACE, OS, LAB (`-tinta` para fundo claro, `-areia` para escuro) |
 | `assets/farol/` | Farol, Farol sólido, Órbita, favicon, avatar |
 | `assets/grafismos/` | Frequência, Luz Maré/Iridescente/Brasa, Grelha |
+| `assets/materia/` | Matéria 3D (PNG transparente): clay, vidro holográfico e wireframe (`-tinta` para claro, `-areia` para escuro) |
 | `docs/` | Brand book: fundamentos, logótipo, imagem e motion, aplicações e regras |
 | `scripts/farol.py` | Gera o Farol e os lockups (geometria + Anton em contornos) |
+| `scripts/materia/` | Gera a Matéria 3D em three.js (`npm run render:materia`) |
 
 Assets por URL num projeto Vite: `import logo from "@onda/design-system/assets/logo/onda-principal-areia.svg"`.
 
